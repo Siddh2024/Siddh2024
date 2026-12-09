@@ -42,11 +42,14 @@ A passionate full-stack developer focused on building responsive user interfaces
 ### 💼 Experience & Open Source Contributions
 
 #### 👩‍💻 **Open Source Contributor** | [GirlScript Summer of Code (GSSoC'26 Official Profile)](https://gssoc.girlscript.org/profile/01029828-e307-4986-ad6b-eeee151e6e9b)
-*Jun 2026 - Present*
+*Jun 2026 - Sep 2026*
 
 - **Collaborative Development:** Contributing to open-source codebases by resolving tracked issues, optimizing application performance, and implementing enhancements.
 - **Git Workflow Mastery:** Actively managing code changes using Git, maintaining branch integrity, addressing reviews, and ensuring smooth merge requests.
 - **Tech Stack Applied:** Writing modular, structured code utilizing HTML, CSS, JavaScript, React, and server-side logic to address real-world community project requirements.
+
+- **GssoC Badges:**
+
 
 ---
 
