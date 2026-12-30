@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 38" width="136" height="38" shape-rendering="crispEdges" role="img" aria-label="LINKEDIN">
+  <rect x="5" y="5" width="130" height="32" fill="#010409"/>
+  <rect x="1" y="1" width="130" height="32" fill="#1B2028" stroke="#484F58" stroke-width="1.5"/>
+  <g transform="translate(10, 8)" shape-rendering="geometricPrecision"><rect x="2" y="2" width="14" height="14" fill="#E6EDF3"/><rect x="4.6" y="7.5" width="1.7" height="5.8" fill="#0D1117"/><rect x="4.6" y="4.5" width="1.7" height="1.7" fill="#0D1117"/><path d="M8.5 13.3V7.5h1.6v.9c.4-.6 1-.9 1.8-.9 1.3 0 2 .9 2 2.4v3.4h-1.7v-3c0-.8-.3-1.3-1-1.3s-1.1.5-1.1 1.3v3H8.5z" fill="#0D1117"/></g>
+  <text x="33" y="21" fill="#E6EDF3" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="bold" letter-spacing="1.3">LINKEDIN</text>
+</svg>

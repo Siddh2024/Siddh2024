@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 142 38" width="142" height="38" shape-rendering="crispEdges" role="img" aria-label="PORTFOLIO">
+  <rect x="5" y="5" width="136" height="32" fill="#010409"/>
+  <rect x="1" y="1" width="136" height="32" fill="#1B2028" stroke="#484F58" stroke-width="1.5"/>
+  <g transform="translate(10, 8)" shape-rendering="geometricPrecision"><circle cx="9" cy="9" r="6.5" fill="none" stroke="#E6EDF3" stroke-width="1.5"/><ellipse cx="9" cy="9" rx="3" ry="6.5" fill="none" stroke="#E6EDF3" stroke-width="1.2"/><line x1="2.5" y1="9" x2="15.5" y2="9" stroke="#E6EDF3" stroke-width="1.2"/></g>
+  <text x="33" y="21" fill="#E6EDF3" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="bold" letter-spacing="1.3">PORTFOLIO</text>
+</svg>
